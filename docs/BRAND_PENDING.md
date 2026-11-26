@@ -14,7 +14,7 @@ The GlowJ direction is **approved for the Stage 1 Coming Soon design** (see [DES
 | Bottle / packaging | Deliberately **not shown** in Stage 1. Authoritative for future product work | — |
 | Photography | None yet | — |
 | Favicon | Official droplet, cropped and resized only (`src/app/favicon.ico` 16/32/48, `src/app/apple-icon.png` 180; `scripts/generate-favicon.py`). The lowercase g of the wordmark was evaluated and rejected: it reads as a "9" at 16 px and vanishes on dark tabs | `src/app/` |
-| OG image | Not provided | — |
+| Share image (Open Graph / Twitter) | 1200×630 per language, made from the official logo, droplet, halo and the approved headline and category line (`public/images/glowj-share-{vi,en}.png`, `scripts/generate-share-images.mjs`). Founder to approve the look | `src/lib/seo.ts`, `src/app/[locale]/layout.tsx` |
 | Zalo Official Account link + QR | **Not provided.** The post-signup Zalo step is not rendered at all until both are set (then it appears automatically) | `src/content/site.ts` (`social.zalo`, `social.zaloQr`) |
 | Contact / social links | `null` | `src/content/site.ts` |
 | Search indexing | OFF (`noindex`, robots `Disallow: /`, empty sitemap) | `src/config/seo.ts` |

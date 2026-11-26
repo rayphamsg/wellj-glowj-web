@@ -5,7 +5,7 @@ import { indexable } from "@/config/seo";
 import { site } from "@/content/site";
 import { getDictionary } from "@/lib/i18n/dictionary";
 import { isLocale, LOCALES, OG_LOCALE } from "@/lib/i18n/locales";
-import { absoluteUrl, languageAlternates, localePath } from "@/lib/seo";
+import { absoluteUrl, languageAlternates, localePath, SHARE_IMAGE_SIZE, shareImageUrl } from "@/lib/seo";
 import "../globals.css";
 
 // Be Vietnam Pro for everything (drawn for Vietnamese; stacked diacritics stay clean):
@@ -53,8 +53,9 @@ export async function generateMetadata({ params }: Pick<LayoutProps, "params">):
       description: meta.description,
       url: absoluteUrl(localePath(locale)),
       locale: OG_LOCALE[locale],
+      images: [{ url: shareImageUrl(locale), ...SHARE_IMAGE_SIZE, alt: meta.title }],
     },
-    twitter: { card: "summary_large_image", title: meta.title, description: meta.description },
+    twitter: { card: "summary_large_image", title: meta.title, description: meta.description, images: [shareImageUrl(locale)] },
     robots: { index: indexable, follow: indexable },
   };
 }
