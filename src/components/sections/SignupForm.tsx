@@ -18,11 +18,13 @@ type SignupFormProps = {
   /** Short consent/privacy notice under the strip. Version: src/lib/lead-capture/consent.ts. */
   consentNotice: string;
   successMessage: string;
+  /** One line under the confirmation: what happens next. */
+  successNote: string;
   errorMessages: {
     invalid: string;
     unavailable: string;
   };
-  /** Shown only after Netlify accepted the submission, below the confirmation (the optional Zalo step). */
+  /** Shown only after Netlify accepted the submission, below the confirmation and the note (the share button, then the optional Zalo step). */
   successSlot?: ReactNode;
 };
 
@@ -49,6 +51,7 @@ export function SignupForm({
   submitLabel,
   consentNotice,
   successMessage,
+  successNote,
   errorMessages,
   successSlot,
 }: SignupFormProps) {
@@ -129,6 +132,7 @@ export function SignupForm({
         {/* One persistent live region: it announces the success bar or the error message. */}
         <div role="status" aria-live="polite">
           {success && <p className="signup-success bg-ink px-5 py-4 text-[17px] font-semibold uppercase tracking-[0.04em] text-air">{successMessage}</p>}
+        {success && <p className="signup-follow mt-3 text-[15px] font-medium leading-snug">{successNote}</p>}
           {error && (
             <p id={errorId} className="mt-3 text-[15px] font-semibold">
               <span aria-hidden="true">! </span>

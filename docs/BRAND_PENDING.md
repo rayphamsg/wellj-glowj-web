@@ -6,6 +6,7 @@ The GlowJ direction is **approved for the Stage 1 Coming Soon design** (see [DES
 |---|---|---|
 | Headline, support, category, field label, CTA (vi + en) | Approved | `src/content/{vi,en}/index.ts` |
 | Product identity / category line | **Decided (founder):** VI "GlowJ — Mix Khoáng Rạng Ngời." (previously "Mix bù khoáng rạng ngời"; "bù" removed as a labeling precaution, positioning unchanged); EN "Natural electrolyte hydration for active women." Claims review still required before production | `src/content/{vi,en}/index.ts` |
+| After-signup note and share-button copy (`signup.successNote`, `signup.share`) | **DRAFT, not approved.** Option A of three offered; the note must match the consent notice. Founder and legal review before live | `src/content/{vi,en}/index.ts` |
 | Consent notice and success/error messages | **DRAFT microcopy, not approved** | `src/content/{vi,en}/index.ts` |
 | Consent version | `draft-0` (wording is the draft above) | `src/lib/lead-capture/consent.ts` |
 | Logo | Official vector, unchanged (`brand-assets/official/glowj-logo-vector.pdf`) | `src/components/brand/GlowJLogo.tsx` |

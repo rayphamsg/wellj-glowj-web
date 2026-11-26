@@ -551,7 +551,8 @@ html[data-signup="success"] .halo-ring {
     animation: zalo-in 600ms ease 0.7s backwards;
   }
 
-  .signup-success {
+  .signup-success,
+  .signup-follow {
     animation: success-in 280ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
   }
 }

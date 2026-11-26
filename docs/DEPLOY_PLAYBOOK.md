@@ -15,7 +15,7 @@ How GlowJ gets from a change to the live site without surprises. Adapted from th
 | `netlify.toml` in the repo | none: Netlify auto-detects Next.js (`npm run build`, Node from `.nvmrc`) | Verified |
 | Netlify Forms | form `glowj-coming-soon`, blueprint `public/__forms.html` | Verified in code; Form detection and a real submission in Netlify are **UNVERIFIED** |
 
-Do not assume the GitHub default branch is the Netlify production branch. In IronJ it was not. Until the two UNVERIFIED rows above are filled in, **do not push, merge or change any Netlify setting**, and treat every push to a branch that Netlify builds as a possible production deploy.
+Do not assume the GitHub default branch is the Netlify production branch: for GlowJ it is not (`main` holds only the initial commit). Every push to the production branch goes live, so push there only on the founder's explicit approval. Until the deployed-commit row above is filled in, state that the base of a preview is assumed, not verified.
 
 ## 1. Know which branch is production before writing code
 - In Netlify: Project configuration → Build & deploy → **Branches and deploy contexts** (or Deploys → Deploy settings). Read **Production branch**.

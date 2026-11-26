@@ -3,12 +3,14 @@ import { FillLine } from "@/components/fill/FillLine";
 import { Headline } from "@/components/fill/Headline";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { ShareLink } from "@/components/sections/ShareLink";
 import { SignupForm } from "@/components/sections/SignupForm";
 import { ZaloContinuation } from "@/components/sections/ZaloContinuation";
 import { isEnabled } from "@/config/features";
 import { site } from "@/content/site";
 import { getDictionary } from "@/lib/i18n/dictionary";
 import { isLocale } from "@/lib/i18n/locales";
+import { absoluteUrl, localePath } from "@/lib/seo";
 
 /**
  * Stage 1 Coming Soon: "The Fill Line" (docs/DESIGN_SYSTEM.md).
@@ -19,6 +21,9 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   const { home, signup } = getDictionary(locale);
+  const { share, ...signupProps } = signup;
+  // The official address of the language being viewed, also on a preview: sharing never spreads a preview link.
+  const shareUrl = absoluteUrl(localePath(locale));
   // The optional Zalo step needs the real Official Account link AND its QR. Until both are set in
   // src/content/site.ts nothing about Zalo is rendered: no placeholder, no disabled button, no note.
   const { zalo, zaloQr } = site.social;
@@ -59,8 +64,13 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                 <SignupForm
                   locale={locale}
                   placement="hero"
-                  {...signup}
-                  successSlot={zaloStep}
+                  {...signupProps}
+                  successSlot={
+                    <>
+                      <ShareLink label={share.label} copiedLabel={share.copied} title={share.title} text={share.text} url={shareUrl} />
+                      {zaloStep}
+                    </>
+                  }
                 />
               )}
 

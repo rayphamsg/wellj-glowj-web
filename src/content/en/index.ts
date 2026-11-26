@@ -41,6 +41,10 @@ export const en: Dictionary = {
     consentNotice: "By submitting your Zalo number, you agree to be contacted by GlowJ about the launch.",
     // Confirmation from the approved after-submit flow (shown in capitals).
     successMessage: "You’re on the list.",
+    // DRAFT, not approved (option A of three offered to the founder). Must match the consent notice above.
+    successNote: "We’ll message you when GlowJ launches.",
+    // DRAFT, not approved.
+    share: { label: "Share GlowJ", copied: "Link copied", title: "GlowJ", text: "Hydrate Your Glow. GlowJ is coming soon." },
     errorMessages: {
       // DRAFT, not approved.
       invalid: "That Zalo number doesn't look right. Please check it and try again.",

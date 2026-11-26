@@ -33,4 +33,4 @@ Official site for **GlowJ by WellJ** at `https://drinkglowj.com`. GlowJ is a **s
 - [docs/DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md): the implemented "Fill Line" art direction for Stage 1 (spec, file map, deviations)
 - [docs/STAGES.md](docs/STAGES.md): stages and feature flags
 - [docs/BRAND_PENDING.md](docs/BRAND_PENDING.md): what is still awaiting approval
-- [docs/DEPLOY_PLAYBOOK.md](docs/DEPLOY_PLAYBOOK.md): Netlify branch/preview/production workflow, rollback, credit tips. The Netlify production branch is **unverified** until the founder confirms it; do not push or merge until then.
+- [docs/DEPLOY_PLAYBOOK.md](docs/DEPLOY_PLAYBOOK.md): Netlify branch/preview/production workflow, rollback, credit tips. The Netlify production branch is `claude/glowj-coming-soon` (confirmed by the founder); every push to it goes live, so push there only on the founder's explicit approval.

@@ -38,7 +38,7 @@ describe("after-submit copy", () => {
 describe("Zalo step is optional, delayed and only after a real success", () => {
   it("renders nothing before the submission was accepted", () => {
     assert.match(form, /\{success && successSlot\}/);
-    assert.match(page, /successSlot=\{zaloStep\}/);
+    assert.match(page, /successSlot=\{\s*<>[\s\S]*?\{zaloStep\}\s*<\/>\s*\}/);
     assert.equal((form.match(/successSlot/g) ?? []).length, 3, "prop type, destructure and the one render, nothing else");
   });
 

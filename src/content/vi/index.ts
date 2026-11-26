@@ -44,6 +44,10 @@ export const vi: Dictionary = {
     consentNotice: "Bằng việc gửi số Zalo, bạn đồng ý để GlowJ liên hệ với bạn về lần ra mắt.",
     // Confirmation from the approved after-submit flow (shown in capitals).
     successMessage: "Đã ghi nhận.",
+    // DRAFT, not approved (option A of three offered to the founder). Must match the consent notice above.
+    successNote: "GlowJ sẽ nhắn bạn khi ra mắt.",
+    // DRAFT, not approved.
+    share: { label: "Chia sẻ GlowJ", copied: "Đã sao chép link", title: "GlowJ", text: "Bù lại để luôn tươi. GlowJ sắp ra mắt." },
     errorMessages: {
       // DRAFT, not approved.
       invalid: "Số Zalo chưa đúng. Bạn kiểm tra lại giúp mình nhé.",

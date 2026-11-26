@@ -27,7 +27,7 @@ try {
   await page.goto(`${base}/vi`, { waitUntil: "networkidle" });
   const input = page.locator("#contact-hero");
   const submit = page.locator("button[type=submit]");
-  const status = page.locator("[role=status]");
+  const status = page.locator("form [role=status]");
 
   // 1. Pending: the number stays, the button is disabled, a second click sends nothing.
   await input.fill("0912 345 678");
