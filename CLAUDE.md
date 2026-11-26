@@ -16,7 +16,7 @@ Official site for **GlowJ by WellJ** at `https://drinkglowj.com`. GlowJ is a **s
 - Never copy anything from the IronJ repo into GlowJ except neutral technical code: no IronJ copy, colours, assets, J-device, motion language or category wording.
 - All visible copy lives in `src/content/{vi,en}/`, not in components. Both languages share the `Dictionary` type in `src/content/types.ts`.
 - Use semantic design tokens only (`src/app/globals.css`); never raw colours in components. Keep motion slow and reduced-motion safe.
-- "Mix bù khoáng rạng ngời" is GlowJ's Vietnamese-only category phrase; never render it in the English locale.
+- "Mix Khoáng Rạng Ngời" is GlowJ's Vietnamese-only category phrase (it replaced "Mix bù khoáng rạng ngời"; "bù" was removed from the product identity as a labeling precaution, positioning unchanged); never render it in the English locale. "khoáng" means electrolytes: English functional copy says "electrolytes", never "minerals". Vietnamese marketing copy may still use "bù khoáng" and "điện giải", subject to claims review. ("mineral white" is a colour name and stays.)
 - The official logo and droplet in `brand-assets/official/` are the single source of truth (used by `GlowJLogo.tsx` and `public/images/glowj-droplet.webp`). Never redraw, reinterpret, distort, recolour or approximate them; build effects around them.
 - **Do NOT reveal the GlowJ bottle or packaging on Stage 1 / Coming Soon routes** (no bottle image, silhouette or recognisable packaging treatment). Keep bottle references out of `public/`.
 - Server Components by default; `"use client"` only when interactivity requires it.
@@ -33,3 +33,4 @@ Official site for **GlowJ by WellJ** at `https://drinkglowj.com`. GlowJ is a **s
 - [docs/DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md): the implemented "Fill Line" art direction for Stage 1 (spec, file map, deviations)
 - [docs/STAGES.md](docs/STAGES.md): stages and feature flags
 - [docs/BRAND_PENDING.md](docs/BRAND_PENDING.md): what is still awaiting approval
+- [docs/DEPLOY_PLAYBOOK.md](docs/DEPLOY_PLAYBOOK.md): Netlify branch/preview/production workflow, rollback, credit tips. The Netlify production branch is **unverified** until the founder confirms it; do not push or merge until then.

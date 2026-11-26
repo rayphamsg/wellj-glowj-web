@@ -12,7 +12,7 @@ This document is the single source of truth for the Stage 1 Coming Soon page. It
 
 ## 0. Brand frame and fixed constraints
 
-- **Positioning:** premium hydration drink for active women. **Hydration first, glow second.** Glow is the *result* of replenishment and freshness, never a cosmetic effect. Mental territory: hydration → mineral replenishment → freshness → radiance → glow.
+- **Positioning:** premium hydration drink for active women. **Hydration first, glow second.** Glow is the *result* of replenishment and freshness, never a cosmetic effect. Mental territory: hydration → electrolyte replenishment → freshness → radiance → glow.
 - **Audience:** women about 28–50 (sweet spot 30–45), urban, health- and appearance-conscious, active lifestyle (pickleball, pilates, yoga, light gym, golf, cycling, light running).
 - **GlowJ is NOT:** IronJ for women, a beauty supplement, skincare, spa, a pink soft drink, fruit juice, or a hardcore sports drink.
 - **Target feeling:** fresh / mineral / beverage / modern FMCG. **Not:** warm wellness / editorial / spa / "AI-premium".
@@ -145,7 +145,7 @@ How this prevents the "pink soft drink" read: air always sits on top and holds t
 | EN | `Hydrate` / `Your` **`Glow.`** | `Hydrate` / `Your` / **`Glow.`** |
 
 - **Eyebrow** ("SẮP RA MẮT" / "COMING SOON"): SemiBold 13px, caps, tracking +0.2em, ink, preceded by a 24×2px ink rule.
-- **Category line:** Bold, 22px desktop / 17px mobile, sentence case, ink, preceded by a **40×3px ink bar** (pack-legend logic). VI only: "GlowJ — Mix bù khoáng rạng ngời."; EN: "Natural hydration for active women." Never render the Vietnamese phrase in English.
+- **Category line:** Bold, 22px desktop / 17px mobile, sentence case, ink, preceded by a **40×3px ink bar** (pack-legend logic). VI only: "GlowJ — Mix Khoáng Rạng Ngời."; EN: "Natural electrolyte hydration for active women." Never render the Vietnamese phrase in English. (The Vietnamese identity was previously "Mix bù khoáng rạng ngời"; "bù" was removed deliberately as a labeling precaution. The positioning is unchanged: "khoáng" means electrolytes, and English functional copy says "electrolytes", never "minerals".)
 - **Moments:** SemiBold 22px desktop / 19px mobile, line-height 1.3, ink on coral. Desktop: each sentence on its own line (four beats).
 - **Body:** Medium 18px desktop / 16px mobile, line-height 1.55, ink, max 46ch.
 - **Form:** field label SemiBold 14px ink; input Medium 18px (≥ 16px, no iOS zoom); CTA Bold 17px air on ink; consent Regular 13px, line-height 1.45, max 60ch, ink.
@@ -171,7 +171,7 @@ Banned: shadows, blur, glass, inner glows, noise grain, soft-UI rounded surfaces
 - **A vessel being filled:** the screen is the container; coral is the drink at a visible level. Drinkability without bottle or glass.
 - **An object in liquid:** the submerged droplet seen through the veil; the meniscus climbs its edges. Real surface physics, not decoration.
 - **Pour and rise:** the initial pour and the restrained post-signup rise act out filling and replenishing.
-- **Category truth:** "Mix" + dissolving = the mineral mix entering water.
+- **Category truth:** "Mix" + dissolving = the electrolyte mix entering water.
 - Never: bottle, glass, splash, bubbles, floating droplets, cosmetic glow.
 
 ## 11. Glow signal
@@ -300,7 +300,7 @@ Only through: Bold type at poster scale with hard full stops and a single coral 
 1. Headline, with coral "tươi." / "Glow."
 2. The droplet breaking the surface, with the air/coral division
 3. The ink CTA block in the liquid
-4. Category line ("GlowJ — Mix bù khoáng rạng ngời." / "Natural hydration for active women.")
+4. Category line ("GlowJ — Mix Khoáng Rạng Ngời." / "Natural electrolyte hydration for active women.")
 5. Official logo
 6. Eyebrow
 7. Halftone halo (felt more than read)

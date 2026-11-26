@@ -6,13 +6,16 @@ import type { Dictionary } from "../types";
  * DRAFT microcopy, not yet approved: replace them when the final wording is
  * provided (and add a new consent version; see src/lib/lead-capture/consent.ts).
  *
- * "Mix bù khoáng rạng ngời" is GlowJ's category phrase. It belongs to the
+ * "Mix Khoáng Rạng Ngời" is GlowJ's category phrase. It belongs to the
  * Vietnamese experience only and is never rendered by the English locale.
+ * It replaced "Mix bù khoáng rạng ngời": "bù" was removed from the product identity as a
+ * labeling precaution; the functional positioning (natural electrolyte hydration) is unchanged,
+ * and Vietnamese marketing copy may still say "bù khoáng" and "điện giải".
  */
 export const vi: Dictionary = {
   meta: {
-    title: "GlowJ — Mix bù khoáng rạng ngời",
-    description: "Bù khoáng, cấp nước từ bên trong — cho vẻ ngoài tươi khỏe, rạng ngời mỗi ngày. Sắp ra mắt.",
+    title: "GlowJ — Mix Khoáng Rạng Ngời",
+    description: "Bù khoáng điện giải, cấp nước từ bên trong — cho vẻ ngoài tươi khỏe, rạng ngời mỗi ngày. Sắp ra mắt.",
   },
   header: { languageSwitchLabel: "English" },
   home: {
@@ -22,9 +25,9 @@ export const vi: Dictionary = {
     headlineLines: { wide: ["Bù lại để", "luôn tươi."], narrow: ["Bù lại", "để luôn", "tươi."] },
     support: {
       moments: ["Một ngày bận rộn.", "Một trận pickleball.", "Một buổi tập.", "Một chiều ngoài nắng."],
-      body: "Cơ thể mất nước và khoáng chất nhiều hơn bạn nghĩ. GlowJ giúp bạn bù lại theo một cách tự nhiên hơn — để luôn tươi khỏe, rạng ngời.",
+      body: "Cơ thể mất nước và điện giải nhiều hơn bạn nghĩ. GlowJ giúp bạn bù lại theo một cách tự nhiên hơn — để luôn tươi khỏe, rạng ngời.",
     },
-    category: "GlowJ — Mix bù khoáng rạng ngời.",
+    category: "GlowJ — Mix Khoáng Rạng Ngời.",
     // Optional Zalo step after a successful signup (structure from the working IronJ flow). Wording from the brief.
     zalo: {
       title: "Kết nối Zalo",

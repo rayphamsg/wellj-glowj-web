@@ -6,11 +6,13 @@ import type { Dictionary } from "../types";
  * success/error messages are DRAFT microcopy, not yet approved: replace them
  * when the final wording is provided (and add a new consent version; see
  * src/lib/lead-capture/consent.ts).
+ *
+ * Functional messaging says "electrolytes", never "minerals".
  */
 export const en: Dictionary = {
   meta: {
-    title: "GlowJ — Natural hydration for active women",
-    description: "Natural hydration for active women. Hydrate your glow. Coming soon.",
+    title: "GlowJ — Natural electrolyte hydration for active women",
+    description: "Natural electrolyte hydration for active women. Hydrate your glow. Coming soon.",
   },
   header: { languageSwitchLabel: "Tiếng Việt" },
   home: {
@@ -20,9 +22,9 @@ export const en: Dictionary = {
     headlineLines: { wide: ["Hydrate", "Your Glow."], narrow: ["Hydrate", "Your", "Glow."] },
     support: {
       moments: ["A busy day.", "A pickleball match.", "A workout.", "An afternoon in the heat."],
-      body: "Your body loses more water and minerals than you notice. GlowJ helps you replenish in a more natural way — so you can stay fresh and radiant.",
+      body: "Your body loses more water and electrolytes than you notice. GlowJ helps you replenish in a more natural way — so you can stay fresh and radiant.",
     },
-    category: "Natural hydration for active women.",
+    category: "Natural electrolyte hydration for active women.",
     // Optional Zalo step after a successful signup (structure from the working IronJ flow). English is a working equivalent of the Vietnamese brief.
     zalo: {
       title: "Connect Zalo",
