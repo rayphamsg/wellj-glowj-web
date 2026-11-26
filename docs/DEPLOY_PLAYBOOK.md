@@ -6,7 +6,8 @@ How GlowJ gets from a change to the live site without surprises. Adapted from th
 
 | Item | Value | Status |
 |---|---|---|
-| Netlify **Production branch** | _not provided yet_ | **UNVERIFIED.** The founder reads it in Netlify (section 1) and fills it in here. |
+| Netlify **Production branch** | `claude/glowj-coming-soon` | **Verified** by the founder's screenshot of Netlify → Branches and deploy contexts (2026-11-26). Every push to it goes live. |
+| Netlify **Branch deploys** | "Let me add individual branches": `claude/glowj-messaging-v2` added; Deploy Previews: pull requests only | **Verified** by the founder (screenshot, then branch added) |
 | Commit currently deployed to production | _not provided yet_ | **UNVERIFIED.** Netlify → Deploys → the deploy marked **Production**; note its commit hash here. |
 | GitHub default branch | `main` | Verified (repository state, 2026-11-26) |
 | What `main` contains | Only the "Initial commit" (`f808208`): a README, no site | Verified |
